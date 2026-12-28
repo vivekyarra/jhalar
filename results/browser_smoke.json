@@ -1,0 +1,151 @@
+{
+  "checks": [
+    {
+      "export": 200,
+      "bytes": 17894
+    },
+    {
+      "case": "healthy",
+      "diagnosis": {
+        "status": "cleared",
+        "guilty_role": null,
+        "guilty_agent": null,
+        "guilty_agents": [],
+        "corrected": false,
+        "repair_attempted": false,
+        "disputed_roles": []
+      },
+      "verdict": "\u2713\nAll good\n\nOther agents redid every step and agreed.",
+      "original": 1,
+      "final": 1
+    },
+    {
+      "case": "reader",
+      "diagnosis": {
+        "status": "fault",
+        "guilty_role": "reader",
+        "guilty_agent": "reader-aster",
+        "guilty_agents": [
+          "reader-aster"
+        ],
+        "corrected": true,
+        "repair_attempted": true,
+        "disputed_roles": []
+      },
+      "verdict": "!\nBad bulb found: Reader\n\nOther agents caught it. The answer is fixed.",
+      "original": 2,
+      "final": 1
+    },
+    {
+      "case": "calculator",
+      "diagnosis": {
+        "status": "fault",
+        "guilty_role": "calculator",
+        "guilty_agent": "calculator-banyan",
+        "guilty_agents": [
+          "calculator-banyan"
+        ],
+        "corrected": true,
+        "repair_attempted": true,
+        "disputed_roles": []
+      },
+      "verdict": "!\nBad bulb found: Calculator\n\nOther agents caught it. The answer is fixed.",
+      "original": 1,
+      "final": 1
+    },
+    {
+      "case": "settler",
+      "diagnosis": {
+        "status": "fault",
+        "guilty_role": "settler",
+        "guilty_agent": "settler-elm",
+        "guilty_agents": [
+          "settler-elm"
+        ],
+        "corrected": true,
+        "repair_attempted": true,
+        "disputed_roles": []
+      },
+      "verdict": "!\nBad bulb found: Settler\n\nOther agents caught it. The answer is fixed.",
+      "original": 1,
+      "final": 1
+    },
+    {
+      "case": "one-liar",
+      "diagnosis": {
+        "status": "cleared",
+        "guilty_role": null,
+        "guilty_agent": null,
+        "guilty_agents": [],
+        "corrected": false,
+        "repair_attempted": false,
+        "disputed_roles": []
+      },
+      "verdict": "\u2713\nAll good\n\nOther agents redid every step and agreed.",
+      "original": 1,
+      "final": 1
+    },
+    {
+      "case": "two-liar",
+      "diagnosis": {
+        "status": "disputed",
+        "guilty_role": null,
+        "guilty_agent": null,
+        "guilty_agents": [],
+        "corrected": false,
+        "repair_attempted": false,
+        "disputed_roles": [
+          "calculator"
+        ]
+      },
+      "verdict": "\u25ce\nNot agreed\n\nThe agents disagree, so nobody is blamed. Do not pay yet.",
+      "original": 1,
+      "final": 1
+    },
+    {
+      "case": "three-liar",
+      "diagnosis": {
+        "status": "fault",
+        "guilty_role": "calculator",
+        "guilty_agent": "calculator-dahlia",
+        "guilty_agents": [
+          "calculator-dahlia"
+        ],
+        "corrected": true,
+        "repair_attempted": true,
+        "disputed_roles": []
+      },
+      "verdict": "!\nFOOLED: honest Calculator was punished\n\nToo many liars. This is our known limit.",
+      "original": 1,
+      "final": 1
+    },
+    {
+      "attack": "impersonation",
+      "http": 200
+    },
+    {
+      "attack": "replay",
+      "http": 200
+    },
+    {
+      "attack": "fake_reviews",
+      "http": 200
+    },
+    {
+      "attack": "bad_work",
+      "http": 200
+    },
+    {
+      "attack": "framing",
+      "http": 200
+    },
+    {
+      "sample_options": 6
+    },
+    {
+      "mobile_width": 390,
+      "viewport": 390
+    }
+  ],
+  "console_errors": []
+}

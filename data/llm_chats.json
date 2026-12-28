@@ -1,0 +1,66 @@
+[
+  {
+    "id": "L01",
+    "chat": "[08:41] Asha: paid Rs. 1,250.50 for breakfast, split Asha & Ravi!\nRavi paid ₹300 for tolls; split Asha, Ravi\nOkay done!"
+  },
+  {
+    "id": "L02",
+    "chat": "Meena covered INR 999.99 for the first room among Meena, Asha and Ravi\nAsha spent 210.01 on tea split Asha, Meena\n[21:13] Ravi: paid 145 for parking split Ravi Asha Meena"
+  },
+  {
+    "id": "L03",
+    "chat": "Hey cabin people!\nIsha paid ₹2,349.75 for the cabin, split Isha, Noor, Dev & Kabir\nNoor spent Rs 500 for firewood between Noor and Dev\nDev covered 89.05 for water among Isha Noor Dev Kabir"
+  },
+  {
+    "id": "L04",
+    "chat": "Ayaan paid INR 80 for chai split Ayaan & Leela\nLeela paid INR 80 for chai split Ayaan & Leela\nThose were two separate stops."
+  },
+  {
+    "id": "L05",
+    "chat": "[20:01] Tanya: covered ₹102.01 for snacks; split: Tanya, Mira, Veer\nMira spent Rs. 700 on auto among Veer and Mira\nVeer paid 220 for movie split Tanya/Mira/Veer"
+  },
+  {
+    "id": "L06",
+    "chat": "Kavya paid 1500 for museum passes split Kavya|Arjun|Neha\nPS: the price above is total, not per person."
+  },
+  {
+    "id": "L07",
+    "chat": "Neha paid 120 for lunch split Arjun and Kavya\nArjun paid 40 for tea split Arjun Neha\nKavya covered 19.99 for napkins split Kavya only"
+  },
+  {
+    "id": "L08",
+    "chat": "Asha paid 400 for taxi, split Asha, Ravi\nAsha paid 400 for taxi, split Asha, Ravi\nTwo rides, don't merge them!"
+  },
+  {
+    "id": "L09",
+    "chat": "[05:45] Dev: paid 1.01 for tiny test bill split Dev, Noor, Asha\nNoor covered 0.01 for extra sugar split Dev, Noor\nAsha paid ₹10.05 for breakfast split Asha, Dev, Noor"
+  },
+  {
+    "id": "L10",
+    "chat": "Ravi spent Rs. 240.50 on fuel among Ravi and Asha\nMeena covered INR 160 on lunch between Ravi and Asha\nAsha paid 700 for bus split Asha Ravi Meena"
+  },
+  {
+    "id": "L11",
+    "chat": "Asha: I put the entire 900 rupees on my card for dinner. That's for me, Ravi and Meena.\nRavi: I got the 180 rupee ride, just for me and Asha.\nMeena: thanks, no other payments."
+  },
+  {
+    "id": "L12",
+    "chat": "Dev covered ₹600 for fuel, split Dev & Noor.\nNoor: Actually ignore that draft message, there was no fuel purchase.\nNoor paid ₹100 for chai, split Dev & Noor."
+  },
+  {
+    "id": "L13",
+    "chat": "At the food court, Sia fronted 375 rupees for herself, Aman and Zara.\nAman sent the restaurant 199.50 rupees for himself and Zara.\nZara had her own snack for 80 rupees, paid personally and not shared."
+  },
+  {
+    "id": "L14",
+    "chat": "Leela paid 500 for the cab split Leela and Rohan\nRohan paid 100 for tea split Leela and Rohan\nWait, correction: the cab cost 550 total. Same payer and split; replace the first amount."
+  },
+  {
+    "id": "L15",
+    "chat": "Rohan paid 250 for entry split Leela and Rohan\nLeela spent 225 on snacks split Leela and Rohan\nRohan: I'll pay you later (not a payment yet)."
+  },
+  {
+    "id": "L16",
+    "chat": "Asha covered 480 for lunch split Asha, Ravi, Meena\nMeena paid 90.25 for drinks split Meena and Ravi\nRavi paid 1250 for the return train split Asha and Ravi"
+  }
+]

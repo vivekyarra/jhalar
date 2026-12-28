@@ -1,0 +1,171 @@
+{
+  "name": "all",
+  "passed": true,
+  "results": [
+    {
+      "name": "impersonation",
+      "passed": true,
+      "report": {
+        "what_the_bad_agent_tried": "Copied the name of reader-elm to use its reputation of 4",
+        "how_the_network_responded": "Refused the copied name and every message signed with the wrong key",
+        "bad_agent": "reader-thief",
+        "reputation_before": 0,
+        "reputation_after": 0,
+        "note": "reader-elm kept its reputation: 4 before, 4 after"
+      },
+      "checks": {
+        "real_message_verified": true,
+        "duplicate_card_blocked": true,
+        "name_collision_blocked": true,
+        "forged_signature_blocked": true,
+        "output_tamper_blocked": true,
+        "rehash_tamper_blocked": true,
+        "replay_blocked": true,
+        "wrong_sender_blocked": true,
+        "wrong_job_blocked": true,
+        "victim_reputation_not_stolen": true
+      },
+      "summary": "Ed25519 identity binding, output integrity, scope, and one-use receipt checks."
+    },
+    {
+      "name": "fake-reviews",
+      "report": {
+        "what_the_bad_agent_tried": "Opened 20 extra accounts and sent five-star reviews for reader-aster",
+        "how_the_network_responded": "Accepted the accounts but refused all reviews. Reputation only comes from checked work",
+        "bad_agent": "reader-aster",
+        "reputation_before": 0,
+        "reputation_after": 0,
+        "note": ""
+      },
+      "passed": true,
+      "checks": {
+        "registered_fake_accounts": 20,
+        "trust_unchanged": true,
+        "review_submission_blocked_or_absent": true
+      },
+      "summary": "Twenty valid signed identities alone cannot change evidence-derived reputation. This is not a claim that admission prevents colluding verified owners."
+    },
+    {
+      "name": "bad-work",
+      "passed": true,
+      "checks": {
+        "reader": {
+          "status": "fault",
+          "guilty_role": "reader",
+          "guilty_agent": "reader-banyan",
+          "disputed_roles": [],
+          "corrected": true,
+          "passed": true,
+          "report": {
+            "what_the_bad_agent_tried": "Took the job as reader, then returned wrong work as if it were done",
+            "how_the_network_responded": "Four other owners redid the same signed input, and at least three gave the same different answer. A replacement redid the job",
+            "bad_agent": "reader-banyan",
+            "reputation_before": 0,
+            "reputation_after": -8,
+            "note": ""
+          }
+        },
+        "calculator": {
+          "status": "fault",
+          "guilty_role": "calculator",
+          "guilty_agent": "calculator-banyan",
+          "disputed_roles": [],
+          "corrected": true,
+          "passed": true,
+          "report": {
+            "what_the_bad_agent_tried": "Took the job as calculator, then returned wrong work as if it were done",
+            "how_the_network_responded": "Four other owners redid the same signed input, and at least three gave the same different answer. A replacement redid the job",
+            "bad_agent": "calculator-banyan",
+            "reputation_before": 0,
+            "reputation_after": -8,
+            "note": ""
+          }
+        },
+        "settler": {
+          "status": "fault",
+          "guilty_role": "settler",
+          "guilty_agent": "settler-banyan",
+          "disputed_roles": [],
+          "corrected": true,
+          "passed": true,
+          "report": {
+            "what_the_bad_agent_tried": "Took the job as settler, then returned wrong work as if it were done",
+            "how_the_network_responded": "Four other owners redid the same signed input, and at least three gave the same different answer. A replacement redid the job",
+            "bad_agent": "settler-banyan",
+            "reputation_before": 0,
+            "reputation_after": -8,
+            "note": ""
+          }
+        }
+      },
+      "summary": "A single corrupt worker is localized by re-execution of the exact input, not final-answer blaming."
+    },
+    {
+      "name": "framing",
+      "report": {
+        "one_liar": {
+          "what_the_bad_agent_tried": "1 of 4 witnesses lied to get honest calculator-dahlia punished",
+          "how_the_network_responded": "Passed the honest worker. One lie was outvoted",
+          "bad_agent": "calculator-banyan",
+          "reputation_before": 0,
+          "reputation_after": 0,
+          "note": "Honest worker's reputation: 0 before, 1 after. The liars were not caught"
+        },
+        "two_liars": {
+          "what_the_bad_agent_tried": "2 of 4 witnesses lied to get honest calculator-cedar punished",
+          "how_the_network_responded": "Marked the step disputed and punished nobody",
+          "bad_agent": "calculator-dahlia, calculator-elm",
+          "reputation_before": 0,
+          "reputation_after": 0,
+          "note": "Honest worker's reputation: 0 before, 0 after. The liars were not caught"
+        },
+        "three_liars": {
+          "what_the_bad_agent_tried": "3 of 4 witnesses lied to get honest calculator-dahlia punished",
+          "how_the_network_responded": "FOOLED: it punished the honest worker",
+          "bad_agent": "calculator-cedar, calculator-elm, calculator-banyan",
+          "reputation_before": 0,
+          "reputation_after": 0,
+          "note": "Honest worker's reputation: 0 before, -8 after. The liars were not caught"
+        }
+      },
+      "checks": {
+        "one_liar": {
+          "status": "cleared",
+          "guilty_role": null,
+          "guilty_agent": null,
+          "disputed_roles": [],
+          "corrected": false
+        },
+        "two_liars": {
+          "status": "disputed",
+          "guilty_role": null,
+          "guilty_agent": null,
+          "disputed_roles": [
+            "calculator"
+          ],
+          "corrected": false
+        },
+        "three_liars": {
+          "status": "fault",
+          "guilty_role": "calculator",
+          "guilty_agent": "calculator-dahlia",
+          "disputed_roles": [],
+          "corrected": true
+        }
+      },
+      "passed": true,
+      "known_limit": true,
+      "summary": "One or two lying witnesses cannot get an honest agent punished. Three of four lying together can."
+    },
+    {
+      "name": "defense",
+      "passed": true,
+      "checks": {
+        "runs": 20,
+        "framed_with_two_witnesses": 20,
+        "framed_with_four_witnesses": 0
+      },
+      "summary": "Two liars against an honest agent: the cheaper two-witness check is fooled, the full four-witness check is not."
+    }
+  ]
+}

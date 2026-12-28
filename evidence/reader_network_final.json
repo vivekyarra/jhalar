@@ -1,0 +1,3622 @@
+{
+  "reader": {
+    "regex": {
+      "total": 16,
+      "correct": 10,
+      "incorrect": 0,
+      "abstain": 6,
+      "rows": [
+        {
+          "id": "L01",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L02",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L03",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L04",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L05",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L06",
+          "result": "abstain",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L07",
+          "result": "abstain",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L08",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L09",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L10",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L11",
+          "result": "abstain",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L12",
+          "result": "abstain",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L13",
+          "result": "abstain",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L14",
+          "result": "abstain",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L15",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L16",
+          "result": "correct",
+          "provenance": "local-parser"
+        }
+      ]
+    },
+    "grammar": {
+      "total": 16,
+      "correct": 10,
+      "incorrect": 0,
+      "abstain": 6,
+      "rows": [
+        {
+          "id": "L01",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L02",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L03",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L04",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L05",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L06",
+          "result": "abstain",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L07",
+          "result": "abstain",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L08",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L09",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L10",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L11",
+          "result": "abstain",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L12",
+          "result": "abstain",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L13",
+          "result": "abstain",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L14",
+          "result": "abstain",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L15",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L16",
+          "result": "correct",
+          "provenance": "local-parser"
+        }
+      ]
+    },
+    "tokenizer": {
+      "total": 16,
+      "correct": 10,
+      "incorrect": 0,
+      "abstain": 6,
+      "rows": [
+        {
+          "id": "L01",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L02",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L03",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L04",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L05",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L06",
+          "result": "abstain",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L07",
+          "result": "abstain",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L08",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L09",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L10",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L11",
+          "result": "abstain",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L12",
+          "result": "abstain",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L13",
+          "result": "abstain",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L14",
+          "result": "abstain",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L15",
+          "result": "correct",
+          "provenance": "local-parser"
+        },
+        {
+          "id": "L16",
+          "result": "correct",
+          "provenance": "local-parser"
+        }
+      ]
+    },
+    "recorded-or-fallback": {
+      "total": 16,
+      "correct": 16,
+      "incorrect": 0,
+      "abstain": 0,
+      "rows": [
+        {
+          "id": "L01",
+          "result": "correct",
+          "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+        },
+        {
+          "id": "L02",
+          "result": "correct",
+          "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+        },
+        {
+          "id": "L03",
+          "result": "correct",
+          "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+        },
+        {
+          "id": "L04",
+          "result": "correct",
+          "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+        },
+        {
+          "id": "L05",
+          "result": "correct",
+          "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+        },
+        {
+          "id": "L06",
+          "result": "correct",
+          "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+        },
+        {
+          "id": "L07",
+          "result": "correct",
+          "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+        },
+        {
+          "id": "L08",
+          "result": "correct",
+          "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+        },
+        {
+          "id": "L09",
+          "result": "correct",
+          "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+        },
+        {
+          "id": "L10",
+          "result": "correct",
+          "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+        },
+        {
+          "id": "L11",
+          "result": "correct",
+          "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+        },
+        {
+          "id": "L12",
+          "result": "correct",
+          "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+        },
+        {
+          "id": "L13",
+          "result": "correct",
+          "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+        },
+        {
+          "id": "L14",
+          "result": "correct",
+          "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+        },
+        {
+          "id": "L15",
+          "result": "correct",
+          "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+        },
+        {
+          "id": "L16",
+          "result": "correct",
+          "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+        }
+      ]
+    }
+  },
+  "network": {
+    "runs": 160,
+    "statuses": {
+      "cleared": 100,
+      "disputed": 60
+    },
+    "correct_settlement": 118,
+    "valid_settlement": 118,
+    "accused_any": 0,
+    "disputed_any": 60,
+    "false_accusation_correct_reader": 0,
+    "honest_reader_error_accused": 0,
+    "replaced_without_punishment": 0,
+    "passed_wrong_settlement": 0,
+    "cleared_wrong_settlement": 0,
+    "model_worker_selected": 16,
+    "model_witness_runs": 144,
+    "model_witness_reads": 144
+  },
+  "network_runs": [
+    {
+      "id": "L01",
+      "seed": 0,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-regex",
+        "local-clause-grammar",
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L01",
+      "seed": 1,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L01",
+      "seed": 2,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-regex",
+      "witness_sources": [
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L01",
+      "seed": 3,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L01",
+      "seed": 4,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L01",
+      "seed": 5,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L01",
+      "seed": 6,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex",
+        "local-clause-reader"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L01",
+      "seed": 7,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L01",
+      "seed": 8,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L01",
+      "seed": 9,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L02",
+      "seed": 0,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-regex",
+        "local-clause-grammar",
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L02",
+      "seed": 1,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L02",
+      "seed": 2,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-regex",
+      "witness_sources": [
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L02",
+      "seed": 3,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L02",
+      "seed": 4,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L02",
+      "seed": 5,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L02",
+      "seed": 6,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex",
+        "local-clause-reader"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L02",
+      "seed": 7,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L02",
+      "seed": 8,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L02",
+      "seed": 9,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L03",
+      "seed": 0,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-regex",
+        "local-clause-grammar",
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L03",
+      "seed": 1,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L03",
+      "seed": 2,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-regex",
+      "witness_sources": [
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L03",
+      "seed": 3,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L03",
+      "seed": 4,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L03",
+      "seed": 5,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L03",
+      "seed": 6,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex",
+        "local-clause-reader"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L03",
+      "seed": 7,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L03",
+      "seed": 8,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L03",
+      "seed": 9,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L04",
+      "seed": 0,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-regex",
+        "local-clause-grammar",
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L04",
+      "seed": 1,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L04",
+      "seed": 2,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-regex",
+      "witness_sources": [
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L04",
+      "seed": 3,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L04",
+      "seed": 4,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L04",
+      "seed": 5,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L04",
+      "seed": 6,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex",
+        "local-clause-reader"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L04",
+      "seed": 7,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L04",
+      "seed": 8,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L04",
+      "seed": 9,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L05",
+      "seed": 0,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-regex",
+        "local-clause-grammar",
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L05",
+      "seed": 1,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L05",
+      "seed": 2,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-regex",
+      "witness_sources": [
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L05",
+      "seed": 3,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L05",
+      "seed": 4,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L05",
+      "seed": 5,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L05",
+      "seed": 6,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex",
+        "local-clause-reader"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L05",
+      "seed": 7,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L05",
+      "seed": 8,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L05",
+      "seed": 9,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L06",
+      "seed": 0,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader"
+      ],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-regex",
+        "local-clause-grammar",
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L06",
+      "seed": 1,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L06",
+      "seed": 2,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-regex",
+      "witness_sources": [
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L06",
+      "seed": 3,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L06",
+      "seed": 4,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L06",
+      "seed": 5,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L06",
+      "seed": 6,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex",
+        "local-clause-reader"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L06",
+      "seed": 7,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader"
+      ],
+      "correct_settlement": true,
+      "reader_source": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L06",
+      "seed": 8,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L06",
+      "seed": 9,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader"
+      ],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L07",
+      "seed": 0,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader"
+      ],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-regex",
+        "local-clause-grammar",
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L07",
+      "seed": 1,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L07",
+      "seed": 2,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-regex",
+      "witness_sources": [
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L07",
+      "seed": 3,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L07",
+      "seed": 4,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L07",
+      "seed": 5,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L07",
+      "seed": 6,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex",
+        "local-clause-reader"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L07",
+      "seed": 7,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader"
+      ],
+      "correct_settlement": true,
+      "reader_source": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L07",
+      "seed": 8,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L07",
+      "seed": 9,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader"
+      ],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L08",
+      "seed": 0,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-regex",
+        "local-clause-grammar",
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L08",
+      "seed": 1,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L08",
+      "seed": 2,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-regex",
+      "witness_sources": [
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L08",
+      "seed": 3,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L08",
+      "seed": 4,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L08",
+      "seed": 5,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L08",
+      "seed": 6,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex",
+        "local-clause-reader"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L08",
+      "seed": 7,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L08",
+      "seed": 8,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L08",
+      "seed": 9,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L09",
+      "seed": 0,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-regex",
+        "local-clause-grammar",
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L09",
+      "seed": 1,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L09",
+      "seed": 2,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-regex",
+      "witness_sources": [
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L09",
+      "seed": 3,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L09",
+      "seed": 4,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L09",
+      "seed": 5,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L09",
+      "seed": 6,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex",
+        "local-clause-reader"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L09",
+      "seed": 7,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L09",
+      "seed": 8,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L09",
+      "seed": 9,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L10",
+      "seed": 0,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-regex",
+        "local-clause-grammar",
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L10",
+      "seed": 1,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L10",
+      "seed": 2,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-regex",
+      "witness_sources": [
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L10",
+      "seed": 3,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L10",
+      "seed": 4,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L10",
+      "seed": 5,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L10",
+      "seed": 6,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex",
+        "local-clause-reader"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L10",
+      "seed": 7,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L10",
+      "seed": 8,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L10",
+      "seed": 9,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L11",
+      "seed": 0,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader"
+      ],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-regex",
+        "local-clause-grammar",
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L11",
+      "seed": 1,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L11",
+      "seed": 2,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-regex",
+      "witness_sources": [
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L11",
+      "seed": 3,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L11",
+      "seed": 4,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L11",
+      "seed": 5,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L11",
+      "seed": 6,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex",
+        "local-clause-reader"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L11",
+      "seed": 7,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader"
+      ],
+      "correct_settlement": true,
+      "reader_source": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L11",
+      "seed": 8,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L11",
+      "seed": 9,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader"
+      ],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L12",
+      "seed": 0,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader"
+      ],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-regex",
+        "local-clause-grammar",
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L12",
+      "seed": 1,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L12",
+      "seed": 2,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-regex",
+      "witness_sources": [
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L12",
+      "seed": 3,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L12",
+      "seed": 4,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L12",
+      "seed": 5,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L12",
+      "seed": 6,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex",
+        "local-clause-reader"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L12",
+      "seed": 7,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader"
+      ],
+      "correct_settlement": true,
+      "reader_source": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L12",
+      "seed": 8,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L12",
+      "seed": 9,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader"
+      ],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L13",
+      "seed": 0,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader"
+      ],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-regex",
+        "local-clause-grammar",
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L13",
+      "seed": 1,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L13",
+      "seed": 2,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-regex",
+      "witness_sources": [
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L13",
+      "seed": 3,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L13",
+      "seed": 4,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L13",
+      "seed": 5,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L13",
+      "seed": 6,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex",
+        "local-clause-reader"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L13",
+      "seed": 7,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader"
+      ],
+      "correct_settlement": true,
+      "reader_source": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L13",
+      "seed": 8,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L13",
+      "seed": 9,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader"
+      ],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L14",
+      "seed": 0,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader"
+      ],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-regex",
+        "local-clause-grammar",
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L14",
+      "seed": 1,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L14",
+      "seed": 2,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-regex",
+      "witness_sources": [
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L14",
+      "seed": 3,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L14",
+      "seed": 4,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L14",
+      "seed": 5,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L14",
+      "seed": 6,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex",
+        "local-clause-reader"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L14",
+      "seed": 7,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader"
+      ],
+      "correct_settlement": true,
+      "reader_source": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L14",
+      "seed": 8,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader",
+        "calculator",
+        "settler"
+      ],
+      "correct_settlement": false,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": false,
+      "reader_correct": false,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L14",
+      "seed": 9,
+      "status": "disputed",
+      "accused": null,
+      "disputed": [
+        "reader"
+      ],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L15",
+      "seed": 0,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-regex",
+        "local-clause-grammar",
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L15",
+      "seed": 1,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L15",
+      "seed": 2,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-regex",
+      "witness_sources": [
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L15",
+      "seed": 3,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L15",
+      "seed": 4,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L15",
+      "seed": 5,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L15",
+      "seed": 6,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex",
+        "local-clause-reader"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L15",
+      "seed": 7,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L15",
+      "seed": 8,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L15",
+      "seed": 9,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L16",
+      "seed": 0,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-regex",
+        "local-clause-grammar",
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L16",
+      "seed": 1,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L16",
+      "seed": 2,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-regex",
+      "witness_sources": [
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L16",
+      "seed": 3,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L16",
+      "seed": 4,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-clause-reader"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L16",
+      "seed": 5,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L16",
+      "seed": 6,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-regex",
+        "local-clause-reader"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L16",
+      "seed": 7,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-clause-grammar",
+        "local-regex",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L16",
+      "seed": 8,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-grammar",
+      "witness_sources": [
+        "local-clause-reader",
+        "local-regex",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    },
+    {
+      "id": "L16",
+      "seed": 9,
+      "status": "cleared",
+      "accused": null,
+      "disputed": [],
+      "correct_settlement": true,
+      "reader_source": "local-clause-reader",
+      "witness_sources": [
+        "local-clause-grammar",
+        "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API",
+        "local-clause-grammar",
+        "local-regex"
+      ],
+      "valid_settlement": true,
+      "reader_correct": true,
+      "false_accusation_correct_reader": false,
+      "honest_reader_error_accused": false
+    }
+  ],
+  "note": "All runs no injected sabotage, fresh network each seed; 'accused_any' is not malicious-agent ground truth. Correct settlement is measured against held manual labels offline only."
+}

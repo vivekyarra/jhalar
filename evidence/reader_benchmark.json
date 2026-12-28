@@ -1,0 +1,354 @@
+{
+  "regex": {
+    "total": 16,
+    "correct": 10,
+    "incorrect": 0,
+    "abstain": 6,
+    "rows": [
+      {
+        "id": "L01",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L02",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L03",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L04",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L05",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L06",
+        "result": "abstain",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L07",
+        "result": "abstain",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L08",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L09",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L10",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L11",
+        "result": "abstain",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L12",
+        "result": "abstain",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L13",
+        "result": "abstain",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L14",
+        "result": "abstain",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L15",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L16",
+        "result": "correct",
+        "provenance": "local-parser"
+      }
+    ]
+  },
+  "grammar": {
+    "total": 16,
+    "correct": 10,
+    "incorrect": 0,
+    "abstain": 6,
+    "rows": [
+      {
+        "id": "L01",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L02",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L03",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L04",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L05",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L06",
+        "result": "abstain",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L07",
+        "result": "abstain",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L08",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L09",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L10",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L11",
+        "result": "abstain",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L12",
+        "result": "abstain",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L13",
+        "result": "abstain",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L14",
+        "result": "abstain",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L15",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L16",
+        "result": "correct",
+        "provenance": "local-parser"
+      }
+    ]
+  },
+  "tokenizer": {
+    "total": 16,
+    "correct": 10,
+    "incorrect": 0,
+    "abstain": 6,
+    "rows": [
+      {
+        "id": "L01",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L02",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L03",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L04",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L05",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L06",
+        "result": "abstain",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L07",
+        "result": "abstain",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L08",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L09",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L10",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L11",
+        "result": "abstain",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L12",
+        "result": "abstain",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L13",
+        "result": "abstain",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L14",
+        "result": "abstain",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L15",
+        "result": "correct",
+        "provenance": "local-parser"
+      },
+      {
+        "id": "L16",
+        "result": "correct",
+        "provenance": "local-parser"
+      }
+    ]
+  },
+  "recorded-or-fallback": {
+    "total": 16,
+    "correct": 16,
+    "incorrect": 0,
+    "abstain": 0,
+    "rows": [
+      {
+        "id": "L01",
+        "result": "correct",
+        "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      },
+      {
+        "id": "L02",
+        "result": "correct",
+        "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      },
+      {
+        "id": "L03",
+        "result": "correct",
+        "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      },
+      {
+        "id": "L04",
+        "result": "correct",
+        "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      },
+      {
+        "id": "L05",
+        "result": "correct",
+        "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      },
+      {
+        "id": "L06",
+        "result": "correct",
+        "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      },
+      {
+        "id": "L07",
+        "result": "correct",
+        "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      },
+      {
+        "id": "L08",
+        "result": "correct",
+        "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      },
+      {
+        "id": "L09",
+        "result": "correct",
+        "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      },
+      {
+        "id": "L10",
+        "result": "correct",
+        "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      },
+      {
+        "id": "L11",
+        "result": "correct",
+        "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      },
+      {
+        "id": "L12",
+        "result": "correct",
+        "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      },
+      {
+        "id": "L13",
+        "result": "correct",
+        "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      },
+      {
+        "id": "L14",
+        "result": "correct",
+        "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      },
+      {
+        "id": "L15",
+        "result": "correct",
+        "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      },
+      {
+        "id": "L16",
+        "result": "correct",
+        "provenance": "recorded-model: OpenAI ChatGPT coding agent; offline textual inference, no external API"
+      }
+    ]
+  }
+}

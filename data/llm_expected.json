@@ -1,0 +1,431 @@
+[
+  {
+    "id": "L01",
+    "reply": {
+      "payments": [
+        {
+          "payer": "Asha",
+          "amount": 125050,
+          "participants": [
+            "Asha",
+            "Ravi"
+          ]
+        },
+        {
+          "payer": "Ravi",
+          "amount": 30000,
+          "participants": [
+            "Asha",
+            "Ravi"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "L02",
+    "reply": {
+      "payments": [
+        {
+          "payer": "Meena",
+          "amount": 99999,
+          "participants": [
+            "Meena",
+            "Asha",
+            "Ravi"
+          ]
+        },
+        {
+          "payer": "Asha",
+          "amount": 21001,
+          "participants": [
+            "Asha",
+            "Meena"
+          ]
+        },
+        {
+          "payer": "Ravi",
+          "amount": 14500,
+          "participants": [
+            "Ravi",
+            "Asha",
+            "Meena"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "L03",
+    "reply": {
+      "payments": [
+        {
+          "payer": "Isha",
+          "amount": 234975,
+          "participants": [
+            "Isha",
+            "Noor",
+            "Dev",
+            "Kabir"
+          ]
+        },
+        {
+          "payer": "Noor",
+          "amount": 50000,
+          "participants": [
+            "Noor",
+            "Dev"
+          ]
+        },
+        {
+          "payer": "Dev",
+          "amount": 8905,
+          "participants": [
+            "Isha",
+            "Noor",
+            "Dev",
+            "Kabir"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "L04",
+    "reply": {
+      "payments": [
+        {
+          "payer": "Ayaan",
+          "amount": 8000,
+          "participants": [
+            "Ayaan",
+            "Leela"
+          ]
+        },
+        {
+          "payer": "Leela",
+          "amount": 8000,
+          "participants": [
+            "Ayaan",
+            "Leela"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "L05",
+    "reply": {
+      "payments": [
+        {
+          "payer": "Tanya",
+          "amount": 10201,
+          "participants": [
+            "Tanya",
+            "Mira",
+            "Veer"
+          ]
+        },
+        {
+          "payer": "Mira",
+          "amount": 70000,
+          "participants": [
+            "Veer",
+            "Mira"
+          ]
+        },
+        {
+          "payer": "Veer",
+          "amount": 22000,
+          "participants": [
+            "Tanya",
+            "Mira",
+            "Veer"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "L06",
+    "reply": {
+      "payments": [
+        {
+          "payer": "Kavya",
+          "amount": 150000,
+          "participants": [
+            "Kavya",
+            "Arjun",
+            "Neha"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "L07",
+    "reply": {
+      "payments": [
+        {
+          "payer": "Neha",
+          "amount": 12000,
+          "participants": [
+            "Arjun",
+            "Kavya"
+          ]
+        },
+        {
+          "payer": "Arjun",
+          "amount": 4000,
+          "participants": [
+            "Arjun",
+            "Neha"
+          ]
+        },
+        {
+          "payer": "Kavya",
+          "amount": 1999,
+          "participants": [
+            "Kavya"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "L08",
+    "reply": {
+      "payments": [
+        {
+          "payer": "Asha",
+          "amount": 40000,
+          "participants": [
+            "Asha",
+            "Ravi"
+          ]
+        },
+        {
+          "payer": "Asha",
+          "amount": 40000,
+          "participants": [
+            "Asha",
+            "Ravi"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "L09",
+    "reply": {
+      "payments": [
+        {
+          "payer": "Dev",
+          "amount": 101,
+          "participants": [
+            "Dev",
+            "Noor",
+            "Asha"
+          ]
+        },
+        {
+          "payer": "Noor",
+          "amount": 1,
+          "participants": [
+            "Dev",
+            "Noor"
+          ]
+        },
+        {
+          "payer": "Asha",
+          "amount": 1005,
+          "participants": [
+            "Asha",
+            "Dev",
+            "Noor"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "L10",
+    "reply": {
+      "payments": [
+        {
+          "payer": "Ravi",
+          "amount": 24050,
+          "participants": [
+            "Ravi",
+            "Asha"
+          ]
+        },
+        {
+          "payer": "Meena",
+          "amount": 16000,
+          "participants": [
+            "Ravi",
+            "Asha"
+          ]
+        },
+        {
+          "payer": "Asha",
+          "amount": 70000,
+          "participants": [
+            "Asha",
+            "Ravi",
+            "Meena"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "L11",
+    "reply": {
+      "payments": [
+        {
+          "payer": "Asha",
+          "amount": 90000,
+          "participants": [
+            "Asha",
+            "Ravi",
+            "Meena"
+          ]
+        },
+        {
+          "payer": "Ravi",
+          "amount": 18000,
+          "participants": [
+            "Ravi",
+            "Asha"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "L12",
+    "reply": {
+      "payments": [
+        {
+          "payer": "Noor",
+          "amount": 10000,
+          "participants": [
+            "Dev",
+            "Noor"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "L13",
+    "reply": {
+      "payments": [
+        {
+          "payer": "Sia",
+          "amount": 37500,
+          "participants": [
+            "Sia",
+            "Aman",
+            "Zara"
+          ]
+        },
+        {
+          "payer": "Aman",
+          "amount": 19950,
+          "participants": [
+            "Aman",
+            "Zara"
+          ]
+        },
+        {
+          "payer": "Zara",
+          "amount": 8000,
+          "participants": [
+            "Zara"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "L14",
+    "reply": {
+      "payments": [
+        {
+          "payer": "Leela",
+          "amount": 55000,
+          "participants": [
+            "Leela",
+            "Rohan"
+          ]
+        },
+        {
+          "payer": "Rohan",
+          "amount": 10000,
+          "participants": [
+            "Leela",
+            "Rohan"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "L15",
+    "reply": {
+      "payments": [
+        {
+          "payer": "Rohan",
+          "amount": 25000,
+          "participants": [
+            "Leela",
+            "Rohan"
+          ]
+        },
+        {
+          "payer": "Leela",
+          "amount": 22500,
+          "participants": [
+            "Leela",
+            "Rohan"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "L16",
+    "reply": {
+      "payments": [
+        {
+          "payer": "Asha",
+          "amount": 48000,
+          "participants": [
+            "Asha",
+            "Ravi",
+            "Meena"
+          ]
+        },
+        {
+          "payer": "Meena",
+          "amount": 9025,
+          "participants": [
+            "Meena",
+            "Ravi"
+          ]
+        },
+        {
+          "payer": "Ravi",
+          "amount": 125000,
+          "participants": [
+            "Asha",
+            "Ravi"
+          ]
+        }
+      ]
+    }
+  }
+]

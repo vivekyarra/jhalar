@@ -1,0 +1,679 @@
+{
+  "schema": "jhalar_benchmark_v3",
+  "seed": 2026,
+  "runs_per_scenario": 300,
+  "actual_attempted_jobs": 2700,
+  "elapsed_seconds": 36.438,
+  "mean_job_seconds": 0.013467037037092571,
+  "scenarios": {
+    "clean": {
+      "success": {
+        "count": 300,
+        "n": 300,
+        "rate": 1.0,
+        "wilson95": [
+          0.9873570287754538,
+          1.0
+        ]
+      },
+      "correct_final": {
+        "count": 300,
+        "n": 300,
+        "rate": 1.0,
+        "wilson95": [
+          0.9873570287754538,
+          1.0
+        ]
+      },
+      "accusation": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      },
+      "disputed": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      },
+      "localized": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      },
+      "blame_final_correct": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      },
+      "error": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      }
+    },
+    "single_fault": {
+      "success": {
+        "count": 300,
+        "n": 300,
+        "rate": 1.0,
+        "wilson95": [
+          0.9873570287754538,
+          1.0
+        ]
+      },
+      "correct_final": {
+        "count": 300,
+        "n": 300,
+        "rate": 1.0,
+        "wilson95": [
+          0.9873570287754538,
+          1.0
+        ]
+      },
+      "accusation": {
+        "count": 300,
+        "n": 300,
+        "rate": 1.0,
+        "wilson95": [
+          0.9873570287754538,
+          1.0
+        ]
+      },
+      "disputed": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      },
+      "localized": {
+        "count": 300,
+        "n": 300,
+        "rate": 1.0,
+        "wilson95": [
+          0.9873570287754538,
+          1.0
+        ]
+      },
+      "blame_final_correct": {
+        "count": 100,
+        "n": 300,
+        "rate": 0.3333333333333333,
+        "wilson95": [
+          0.2823934472922627,
+          0.38848754311591926
+        ]
+      },
+      "error": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      }
+    },
+    "bad_worker_accomplice": {
+      "success": {
+        "count": 300,
+        "n": 300,
+        "rate": 1.0,
+        "wilson95": [
+          0.9873570287754538,
+          1.0
+        ]
+      },
+      "correct_final": {
+        "count": 300,
+        "n": 300,
+        "rate": 1.0,
+        "wilson95": [
+          0.9873570287754538,
+          1.0
+        ]
+      },
+      "accusation": {
+        "count": 300,
+        "n": 300,
+        "rate": 1.0,
+        "wilson95": [
+          0.9873570287754538,
+          1.0
+        ]
+      },
+      "disputed": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      },
+      "localized": {
+        "count": 300,
+        "n": 300,
+        "rate": 1.0,
+        "wilson95": [
+          0.9873570287754538,
+          1.0
+        ]
+      },
+      "blame_final_correct": {
+        "count": 100,
+        "n": 300,
+        "rate": 0.3333333333333333,
+        "wilson95": [
+          0.2823934472922627,
+          0.38848754311591926
+        ]
+      },
+      "error": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      }
+    },
+    "one_framer": {
+      "success": {
+        "count": 300,
+        "n": 300,
+        "rate": 1.0,
+        "wilson95": [
+          0.9873570287754538,
+          1.0
+        ]
+      },
+      "correct_final": {
+        "count": 300,
+        "n": 300,
+        "rate": 1.0,
+        "wilson95": [
+          0.9873570287754538,
+          1.0
+        ]
+      },
+      "accusation": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      },
+      "disputed": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      },
+      "localized": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      },
+      "blame_final_correct": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      },
+      "error": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      }
+    },
+    "two_framers_cheap_check": {
+      "success": {
+        "count": 200,
+        "n": 300,
+        "rate": 0.6666666666666666,
+        "wilson95": [
+          0.6115124568840807,
+          0.7176065527077372
+        ]
+      },
+      "correct_final": {
+        "count": 100,
+        "n": 300,
+        "rate": 0.3333333333333333,
+        "wilson95": [
+          0.2823934472922627,
+          0.38848754311591926
+        ]
+      },
+      "accusation": {
+        "count": 200,
+        "n": 300,
+        "rate": 0.6666666666666666,
+        "wilson95": [
+          0.6115124568840807,
+          0.7176065527077372
+        ]
+      },
+      "disputed": {
+        "count": 100,
+        "n": 300,
+        "rate": 0.3333333333333333,
+        "wilson95": [
+          0.2823934472922627,
+          0.38848754311591926
+        ]
+      },
+      "localized": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      },
+      "blame_final_correct": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      },
+      "error": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      }
+    },
+    "two_framers": {
+      "success": {
+        "count": 300,
+        "n": 300,
+        "rate": 1.0,
+        "wilson95": [
+          0.9873570287754538,
+          1.0
+        ]
+      },
+      "correct_final": {
+        "count": 300,
+        "n": 300,
+        "rate": 1.0,
+        "wilson95": [
+          0.9873570287754538,
+          1.0
+        ]
+      },
+      "accusation": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      },
+      "disputed": {
+        "count": 200,
+        "n": 300,
+        "rate": 0.6666666666666666,
+        "wilson95": [
+          0.6115124568840807,
+          0.7176065527077372
+        ]
+      },
+      "localized": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      },
+      "blame_final_correct": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      },
+      "error": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      }
+    },
+    "three_framers": {
+      "success": {
+        "count": 200,
+        "n": 300,
+        "rate": 0.6666666666666666,
+        "wilson95": [
+          0.6115124568840807,
+          0.7176065527077372
+        ]
+      },
+      "correct_final": {
+        "count": 100,
+        "n": 300,
+        "rate": 0.3333333333333333,
+        "wilson95": [
+          0.2823934472922627,
+          0.38848754311591926
+        ]
+      },
+      "accusation": {
+        "count": 200,
+        "n": 300,
+        "rate": 0.6666666666666666,
+        "wilson95": [
+          0.6115124568840807,
+          0.7176065527077372
+        ]
+      },
+      "disputed": {
+        "count": 100,
+        "n": 300,
+        "rate": 0.3333333333333333,
+        "wilson95": [
+          0.2823934472922627,
+          0.38848754311591926
+        ]
+      },
+      "localized": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      },
+      "blame_final_correct": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      },
+      "error": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      }
+    },
+    "messy_clean": {
+      "success": {
+        "count": 300,
+        "n": 300,
+        "rate": 1.0,
+        "wilson95": [
+          0.9873570287754538,
+          1.0
+        ]
+      },
+      "correct_final": {
+        "count": 300,
+        "n": 300,
+        "rate": 1.0,
+        "wilson95": [
+          0.9873570287754538,
+          1.0
+        ]
+      },
+      "accusation": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      },
+      "disputed": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      },
+      "localized": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      },
+      "blame_final_correct": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      },
+      "error": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      }
+    },
+    "messy_fault": {
+      "success": {
+        "count": 267,
+        "n": 300,
+        "rate": 0.89,
+        "wilson95": [
+          0.8495437677561146,
+          0.9205947146887394
+        ]
+      },
+      "correct_final": {
+        "count": 300,
+        "n": 300,
+        "rate": 1.0,
+        "wilson95": [
+          0.9873570287754538,
+          1.0
+        ]
+      },
+      "accusation": {
+        "count": 267,
+        "n": 300,
+        "rate": 0.89,
+        "wilson95": [
+          0.8495437677561146,
+          0.9205947146887394
+        ]
+      },
+      "disputed": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      },
+      "localized": {
+        "count": 267,
+        "n": 300,
+        "rate": 0.89,
+        "wilson95": [
+          0.8495437677561146,
+          0.9205947146887394
+        ]
+      },
+      "blame_final_correct": {
+        "count": 100,
+        "n": 300,
+        "rate": 0.3333333333333333,
+        "wilson95": [
+          0.2823934472922627,
+          0.38848754311591926
+        ]
+      },
+      "error": {
+        "count": 0,
+        "n": 300,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.012642971224546034
+        ]
+      }
+    }
+  },
+  "errors": [],
+  "coverage": {
+    "unique_chats": {
+      "exact": 300,
+      "messy": 300
+    },
+    "participants": {
+      "exact:3": 85,
+      "messy:3": 79,
+      "exact:4": 74,
+      "messy:6": 66,
+      "messy:5": 75,
+      "exact:6": 64,
+      "messy:4": 80,
+      "exact:5": 77
+    },
+    "expenses": {
+      "exact:2": 74,
+      "messy:3": 80,
+      "exact:5": 77,
+      "messy:4": 77,
+      "exact:4": 67,
+      "exact:3": 82,
+      "messy:2": 78,
+      "messy:5": 65
+    },
+    "scenario_role_sabotage": {
+      "clean": {
+        "none:none": 300
+      },
+      "single_fault": {
+        "reader:skip": 50,
+        "calculator:move": 100,
+        "settler:skip": 34,
+        "reader:move": 50,
+        "settler:move": 33,
+        "settler:reverse": 33
+      },
+      "bad_worker_accomplice": {
+        "reader:accomplice": 100,
+        "calculator:accomplice": 100,
+        "settler:accomplice": 100
+      },
+      "one_framer": {
+        "reader:frame": 100,
+        "calculator:frame": 100,
+        "settler:frame": 100
+      },
+      "two_framers_cheap_check": {
+        "reader:frame": 100,
+        "calculator:frame": 100,
+        "settler:frame": 100
+      },
+      "two_framers": {
+        "reader:frame": 100,
+        "calculator:frame": 100,
+        "settler:frame": 100
+      },
+      "three_framers": {
+        "reader:frame": 100,
+        "calculator:frame": 100,
+        "settler:frame": 100
+      },
+      "messy_clean": {
+        "none:none": 300
+      },
+      "messy_fault": {
+        "reader:skip": 50,
+        "calculator:move": 100,
+        "settler:skip": 34,
+        "reader:move": 50,
+        "settler:move": 33,
+        "settler:reverse": 33
+      }
+    }
+  },
+  "privacy": "Offline synthetic chats only; no API calls, no user records, no keys; oracle kept separate from network.",
+  "definitions": {
+    "success": "Clean: nobody accused and the result is right. Fault: found and repaired. One or two framers: nobody accused. Three framers and the cheaper check: the attack worked, which is our known limit.",
+    "localization": "A diagnosis of fault at the actual intentionally broken role.",
+    "correct_final": "Independent evaluation checks exact net obligations; not used by network.",
+    "blame_final_correct": "Naive blame-final baseline, fixed as settler.",
+    "scope": "Generated exact and messy synthetic chats with randomized 3–6 participants and 2–5 expenses; synthetic grammar coverage, not independent real-world samples. Wilson intervals describe these simulated trials only."
+  }
+}

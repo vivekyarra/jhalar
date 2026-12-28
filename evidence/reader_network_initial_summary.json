@@ -1,0 +1,47 @@
+{
+  "note": "Before network abstention handling patch; actual captured aggregate output from reader_network_benchmark run using seeds 0,1,2. No per-row raw evidence was persisted for this initial run.",
+  "runs": 48,
+  "statuses": {
+    "cleared": 38,
+    "exception": 6,
+    "disputed": 4
+  },
+  "correct_settlement": 30,
+  "valid_settlement": 30,
+  "accused_any": 0,
+  "disputed_any": 4,
+  "false_accusation_correct_reader": 0,
+  "honest_reader_error_accused": 0,
+  "exceptions": [
+    [
+      "L06",
+      0,
+      "Invalid participant"
+    ],
+    [
+      "L06",
+      1,
+      "Invalid participant"
+    ],
+    [
+      "L06",
+      2,
+      "Invalid participant"
+    ],
+    [
+      "L13",
+      0,
+      "Unparsed expense: Zara had her own snack for 80 rupees, paid personally and not shared."
+    ],
+    [
+      "L13",
+      1,
+      "Missing amount"
+    ],
+    [
+      "L13",
+      2,
+      "Unparsed expense: Zara had her own snack for 80 rupees, paid personally and not shared."
+    ]
+  ]
+}

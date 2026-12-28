@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jhalar: settle the trip, catch the bad agent</title>
+<meta name="description" content="AI agents settle your group trip. If one of them gets it wrong, Jhalar finds it and fixes the answer.">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to app</a>
+<header class="topbar"><div class="brand"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M5 16Q22 36 39 16" fill="none" stroke="#c7b8a2" stroke-width="1.5"/><circle cx="7" cy="18" r="4" fill="#f9bd64"/><circle cx="22" cy="27" r="5" fill="#71d6b9"/><circle cx="37" cy="18" r="4" fill="#f9bd64"/></svg><div><strong>jhalar<span>.</span></strong><small>झालर</small></div></div><button class="stop-all" id="stopAll">STOP all agents</button></header>
+<main id="main">
+<h1>Settle the trip. <em>Catch the bad agent.</em></h1>
+<div class="workspace">
+<aside class="controls panel" aria-label="Trip chat">
+<div class="chat-head"><span class="group-icon">🏖️</span><div><h2>Goa Trip</h2><small>Group chat</small></div><button class="text-btn" id="resetChat">Reset</button></div>
+<label class="sr" for="chat">Trip chat</label><textarea id="chat" rows="6" spellcheck="false" placeholder="Asha paid 1200 for dinner, split Asha Ravi"></textarea>
+<label class="sr" for="example">Choose a chat</label><select id="example" aria-label="Choose a chat"><option value="">Try another chat</option></select>
+<div class="actions"><button class="primary" id="run">Settle up <span>→</span></button><button class="secondary" id="inspect" disabled>Find the bad bulb</button></div>
+<p id="controlStatus" class="micro" role="status"></p>
+<section class="villain" aria-label="Play the villain"><h2>😈 Play the villain</h2>
+<label for="role">Break an agent</label><select id="role"><option value="">Nobody</option><option value="reader">Reader</option><option value="calculator">Calculator</option><option value="settler">Settler</option></select>
+<label for="kind">How</label><select id="kind"><option value="auto">Surprise me</option></select>
+<div class="slider-label"><label for="liars">Liars</label><output id="liarValue" for="liars">0</output></div><input id="liars" type="range" min="0" max="3" step="1" value="0"></section>
+<details id="settings"><summary>Settings</summary>
+<label class="toggle" title="One click: do the job, check it, repair it, deliver it"><strong>Check automatically</strong><input type="checkbox" id="auto" checked aria-label="Check automatically"></label>
+<label class="toggle" title="Off: ask only 2, which two liars can fool"><strong>Ask 4 other agents</strong><input type="checkbox" id="defense" checked aria-label="Ask 4 other agents"></label>
+<label class="toggle" title="Off: trusted agents are checked about 1 time in 4"><strong>Check every step</strong><input type="checkbox" id="force" checked aria-label="Check every step"></label>
+<label class="toggle" title="Agents pause between steps, so you can stop them midway"><strong>Slow motion</strong><input type="checkbox" id="slow"  aria-label="Slow motion"></label>
+</details>
+</aside>
+<section class="stage" aria-label="Agents and answer">
+<div class="panel chain-panel"><button id="stop" class="quiet" disabled>Skip</button><span class="badge" id="jobTag" hidden></span><p id="chainHint" hidden></p>
+<div class="bulbs" id="bulbs"><svg class="wire" viewBox="0 0 900 155" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12 C120 12 170 121 300 65 S450 14 600 65 S780 12 900 12"/><path class="trace" d="M0 12 C120 12 170 121 300 65 S450 14 600 65 S780 12 900 12"/></svg>
+<button class="bulb-slot" data-index="0"><span class="bulb-icon"><svg viewBox="0 0 60 76"><path class="bulb-cap" d="M21 4H39V15H21Z"/><path class="bulb-body" d="M30 15C45 15 53 25 51 40C49 54 36 65 30 73C24 65 11 54 9 40C7 25 15 15 30 15Z"/><path class="filament" d="M30 62V38L22 29M30 38L38 29"/></svg></span><strong>Reader</strong><small>Reads the chat</small><span class="bulb-state">READY</span></button>
+<button class="bulb-slot" data-index="1"><span class="bulb-icon"><svg viewBox="0 0 60 76"><path class="bulb-cap" d="M21 4H39V15H21Z"/><path class="bulb-body" d="M30 15C45 15 53 25 51 40C49 54 36 65 30 73C24 65 11 54 9 40C7 25 15 15 30 15Z"/><path class="filament" d="M30 62V38L22 29M30 38L38 29"/></svg></span><strong>Calculator</strong><small>Does the maths</small><span class="bulb-state">READY</span></button>
+<button class="bulb-slot" data-index="2"><span class="bulb-icon"><svg viewBox="0 0 60 76"><path class="bulb-cap" d="M21 4H39V15H21Z"/><path class="bulb-body" d="M30 15C45 15 53 25 51 40C49 54 36 65 30 73C24 65 11 54 9 40C7 25 15 15 30 15Z"/><path class="filament" d="M30 62V38L22 29M30 38L38 29"/></svg></span><strong>Settler</strong><small>Settles up</small><span class="bulb-state">READY</span></button></div>
+
+<div class="verdict" id="verdict" aria-live="polite"><span class="verdict-icon">◎</span><div><b>Ready</b><p>Three AI agents will work out who pays whom.</p></div></div></div>
+<div class="payments-grid"><div class="panel result repaired"><h2>Who pays whom</h2><div id="repaired" class="empty">Your answer will appear here.</div></div><div class="panel result"><h2>Before checking</h2><div id="original" class="empty">—</div></div></div>
+<div class="panel"><h2>Attack it</h2><div class="attacks"><button data-attack="impersonation">🎭 Steal a name</button><button data-attack="fake_reviews">⭐ Fake reviews</button><button data-attack="bad_work">🧨 Bad work</button><button data-attack="framing">🤝 Frame someone</button><button data-attack="replay">🔁 Resend a message</button></div><div id="attackResult" class="attack-result" aria-live="polite"></div></div>
+</section>
+</div>
+<details class="panel fold directory" id="agentsPanel"><summary>👥 The agents</summary><div id="directory">Loading…</div></details>
+<details class="panel fold" id="activityPanel"><summary>🕒 What happened</summary><div class="log" id="activity" role="log"><p class="empty">Nothing yet.</p></div></details>
+<details class="panel fold" id="evidencePanel"><summary>🔏 Signed proof <span class="badge" id="evidenceTag"></span></summary><a id="exportEvidence" class="quiet" hidden download>Download</a><div id="evidence" class="empty">Settle a trip, then click a bulb.</div></details>
+<footer><span>Three of the four checking agents lying together can still fool it.</span><small>Made-up trips. No real money.</small></footer>
+</main>
+</body>
+</html>
