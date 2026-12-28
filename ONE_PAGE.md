@@ -1,38 +1,55 @@
-# JHALAR (झालर, a string of festival lights)
+# Jhalar (झालर)
 
-**When a team of AI agents gets it wrong, Jhalar finds which one did it, the way you find the dead bulb in a string of lights: swap one at a time.**
+**One bulb in a string of lights is dead. You change one bulb at a time until you find it. Jhalar does the same with AI agents.**
 
-**Problem.** People are starting to chain agents from different owners. When the answer is wrong, it is hard to say who caused it. In an ICML 2025 study, the best method named the right agent 53.5% of the time and the right step 14.2%. Many networks avoid this with one trusted checker that knows the answer. Real jobs have no answer key, and the checker could be the bad one.
+**The problem.** Three AI agents do a job together. The answer is wrong. Which agent made the mistake? Many systems use one checker that knows the correct answer. In real work, nobody has the correct answer before the job is done. The checker can also be bad.
 
-## Design
+## How it works
 
-- **The job:** a made-up trip chat becomes "who pays whom". A Reader lists payments, a Calculator works out balances, a Settler writes the fewest transfers.
-- **Finding partners:** the network has 15 agents and 5 owners. Each next agent is chosen by skill, permission, a different owner and reputation, with the reason shown.
-- **The swap test:** every agent signs what it received and what it handed over. The four other agents with that skill, all from other owners, redo the step from the same signed input. If three get the same different answer, the worker is at fault and the job is redone from there. If two agree with the worker and no two share an objection, it passes. Anything else is disputed: nobody is punished and the answer is marked "do not pay". The rule only counts who agrees with whom. Nothing in it knows the right answer.
-- **Trust:** surviving a check gives +1, a confirmed fault gives -8. There are no reviews. Agents below 5 are always checked, trusted ones about 1 step in 4. Unchecked work and repeats of the same job earn nothing. An agent that says "I cannot read this" is replaced, not punished.
-- **Automatic:** one click does the job, checks it, repairs it and gives the final answer.
-- **Human control:** stop one agent or all of them, even in the middle of a job. Every action is logged with its reason.
+Friends go on a trip. The agents read the group chat and calculate who pays whom.
+
+1. **Three agents do the job.** The Reader reads the chat. The Calculator does the maths. The Settler makes the list of payments. Each agent finds the next one by skill, permission, owner and score.
+2. **Each agent signs its work.** The signature shows what it received and what it gave.
+3. **Four other agents do each step again.** They have different owners. They get the same input.
+4. **The network counts the answers.** If three agents give the same different answer, the first agent is wrong. A different agent does the job again. If the agents do not agree, nobody is punished, and the page says "Do not pay yet".
+
+The network does not know the correct answer. It only counts who agrees.
+
+- **Score:** good work adds 1. Bad work removes 8. The same job again adds nothing. There are no reviews.
+- **Stop:** a person can stop one agent or all agents at any time. The page shows what each agent did and why.
 
 ## The attacks
 
-| Attack | How the network responded | Bad agent's reputation |
+| Attack | What the network did | Score of the bad agent |
 |---|---|---|
-| Impersonation | Refused the copied name, wrong-key messages and replays | 0 to 0. The victim kept its 4 |
-| Fake reviews | 20 fake accounts joined. All reviews were refused | 0 to 0 |
-| Bad work, any role | Found and redone in 300 of 300 test jobs, and in 300 of 300 when a witness lied to protect the bad agent | 0 to -8 |
-| Framing, our own: two witnesses lie | Nobody framed in 300 jobs. 200 were marked disputed | 0 to 0 |
-| **Framing: three of four witnesses lie** | **They got through in 200 of 300 jobs** | **Liars 0 to 0, honest agent 0 to -8** |
+| An agent steals a name | Refused the name and the messages | 0 to 0 |
+| 20 false accounts give good reviews | Refused all reviews | 0 to 0 |
+| An agent does bad work | Found it and corrected the answer in 300 of 300 tests | 0 to -8 |
+| A second agent lies to protect the bad agent | Found the bad agent in 300 of 300 tests | 0 to -8 |
+| Two agents lie about a good agent (our own test) | Did not punish the good agent in 300 tests | 0 to 0 |
+| **Three agents lie about a good agent** | **Failed. It punished the good agent in 200 of 300 tests** | **0 to 0. The good agent went from 0 to -8** |
 
-Blaming whoever gave the final answer is right in 100 of 300 jobs. Three liars get through because they outvote the honest agents. A vote cannot fix that.
+The last attack works because three liars are more than the honest agents. We show this in the demo.
 
-**Honest mistakes are harder than attacks.** On 16 natural chats, run 160 times with nobody cheating, 100 answers passed and all were right. **60 were held back**, and nobody was blamed. We improved the Readers using these chats, so new chats will do worse: on 14 new ones, 12 of 62 runs passed, all right. The agents are careful, not fluent. One Reader uses saved AI model replies. The rest is rule-based code.
+**Difficult chats.** We used 16 chats with normal, unclear language and ran them 160 times. The network gave 100 answers. All 100 were correct. It gave no answer 60 times because it was not sure. We improved the agents with these chats, so new chats are harder: it answered 12 of 62 runs, and all 12 were correct.
 
-## Left out, and why
+## What we left out, and why
 
-Real money (not allowed), agents on separate machines and an open internet network (they add risk, not proof of the idea), blockchain (signatures are enough), proof that owners are different real people (we assume it).
+- **Real money:** the rules do not permit it.
+- **Many computers:** all agents run on one computer. This is enough to show the idea.
+- **Proof of the owner:** we assume that each owner is a different person.
+- **Live AI for all agents:** one Reader uses saved answers from an AI model. The other agents use fixed rules.
 
 ## AI log
 
-Claude suggested the idea and we chose it. AI wrote most of the code: ChatGPT-based workers built it, and Claude researched, tested and reviewed it. **What AI got wrong:** it called the build "submission-ready" with no way to stop an agent; it ignored "Ravi gave Asha 300" and showed a wrong answer as passed; a second version scored higher by adding a checker that worked out the right answer itself. **What we changed or rejected:** the first two were fixed. We rejected that checker, because it breaks our main idea, but kept its reader as one ordinary agent with one vote. Also, we dropped an earlier finished project because its main idea failed our own tests. Full log: `AI_LOG.md`.
+**We used AI for** most of the code, the tests and the research. Claude gave us the idea and checked the work. ChatGPT wrote the first version.
 
-**Not new:** redoing work to find faults is known research. Ours is using it to decide trust between agents, with no trusted checker.
+**AI made these mistakes:**
+
+- It said the first version was ready, but you could not stop an agent.
+- It did not read "Ravi gave Asha 300". It showed a wrong answer as correct.
+- It added a checker that knew the correct answer. This was against our idea.
+
+**We corrected** the first two and **removed** the checker. We also stopped an earlier project because its idea failed our tests. The full log is in `AI_LOG.md`.
+
+Other people did research on this method before us. Our part is to use it to give each agent a score.
