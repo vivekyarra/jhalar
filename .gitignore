@@ -6,8 +6,3 @@ __pycache__/
 *.key
 .claude/
 release/
-results/record_demo.py
-scripts/
-JHALAR_PLAN.md
-BUILD_REPORT.md
-SUBMISSION_CHECKLIST.md
